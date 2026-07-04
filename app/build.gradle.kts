@@ -5,6 +5,7 @@ plugins {
 android {
     namespace = "id.ac.polbeng.sarishafika.fragmentexamplenew1"
     compileSdk {
+
         version = release(36)
     }
 

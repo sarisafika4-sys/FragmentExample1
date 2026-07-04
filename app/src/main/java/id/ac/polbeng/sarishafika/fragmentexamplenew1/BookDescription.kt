@@ -17,6 +17,7 @@ class BookDescription : Fragment()  {
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
+
         savedInstanceState: Bundle?
     ): View {
         _binding = BookDescriptionBinding.inflate(inflater, container,

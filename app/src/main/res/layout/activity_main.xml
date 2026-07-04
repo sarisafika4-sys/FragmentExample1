@@ -6,6 +6,7 @@
     android:orientation="vertical"
     tools:context=".MainActivity">
 
+
     <fragment
         android:id="@+id/fragment_book_title"
 

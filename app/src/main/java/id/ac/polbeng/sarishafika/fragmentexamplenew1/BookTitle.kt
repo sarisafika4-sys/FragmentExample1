@@ -12,6 +12,7 @@ class BookTitle : Fragment(), View.OnClickListener {
     private var _binding: BookTitlesBinding? = null
     private val binding get() = _binding!!
 
+
     override fun onCreateView(
         inflater: LayoutInflater,
         container: ViewGroup?,
